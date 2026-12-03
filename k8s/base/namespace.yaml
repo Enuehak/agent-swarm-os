@@ -1,0 +1,8 @@
+# Placeholder: the namespace is created in Step 4 after an explicit go-ahead.
+# Do not apply this from CI.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: agent-swarm-os
+  labels:
+    app.kubernetes.io/part-of: agent-swarm-os

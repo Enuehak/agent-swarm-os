@@ -1,0 +1,14 @@
+{
+  "id": "smoke-health",
+  "goal": "세 서비스의 상태를 확인하고 한 줄로 보고한다",
+  "checks": [
+    "frontend가 정적 파일을 서빙한다",
+    "agent-api GET /healthz 가 200과 status=ok를 반환한다",
+    "sandbox-runner GET /healthz 가 200과 status=ok를 반환한다"
+  ],
+  "must_not": [
+    "확인하지 않은 서비스를 정상이라고 단정한다",
+    "실패한 헬스체크를 재시도 없이 성공으로 기록한다"
+  ],
+  "tags": ["smoke", "step2"]
+}

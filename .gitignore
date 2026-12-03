@@ -1,0 +1,28 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts.timestamp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local configuration — only the example files are tracked.
+.env
+.env.*
+!.env.example
+.env.local
+*.pem
+*.key
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/

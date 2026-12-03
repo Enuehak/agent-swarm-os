@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warm, paper-like palette: one accent, low contrast, no pure black or white. */
+  --color-background: #f7f3ec;
+  --color-foreground: #221f1a;
+  --color-card: #fffcf5;
+  --color-card-foreground: #221f1a;
+  --color-primary: #bd5f3c;
+  --color-primary-foreground: #fff9f3;
+  --color-secondary: #ece4d5;
+  --color-secondary-foreground: #3b352b;
+  --color-muted: #ece4d5;
+  --color-muted-foreground: #6c6557;
+  --color-accent: #e7dccb;
+  --color-accent-foreground: #221f1a;
+  --color-destructive: #a03a2a;
+  --color-border: #e1d8c7;
+  --color-input: #d7ccb8;
+  --color-ring: #bd5f3c;
+
+  --font-sans:
+    ui-sans-serif, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Pretendard", "Segoe UI", "Malgun Gothic", sans-serif;
+  --font-serif:
+    "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Nanum Myeongjo",
+    "Times New Roman", serif;
+  --font-mono:
+    ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    letter-spacing: -0.011em;
+  }
+
+  ::selection {
+    background-color: #e9cdb9;
+    color: #221f1a;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  max-width: 72rem;
+  padding-inline: 1.5rem;
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+/* A quiet paper grain, drawn in CSS so the app ships no image assets. */
+@utility paper-grain {
+  background-image:
+    radial-gradient(circle at 18% 12%, rgb(189 95 60 / 0.07), transparent 45%),
+    radial-gradient(circle at 82% 0%, rgb(120 109 89 / 0.08), transparent 40%);
+}
