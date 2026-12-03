@@ -1,19 +1,17 @@
-name: CI Pipeline
+name: CI
 
 on:
   push:
-      branches: [ main ]
-        pull_request:
-            branches: [ main ]
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
 
-            jobs:
-              sanity-check:
-                  runs-on: ubuntu-latest
-                      steps:
-                            - name: Checkout code
-                                    uses: actions/checkout@v4
-
-                                          - name: Audit Repository Structure
-                                                  run: |
-                                                            echo "Agent Swarm OS Pipeline Initialized"
-                                                                      ls -la
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify repository structure
+        run: |
+          echo "Agent Swarm OS CI OK"
+          ls -la
