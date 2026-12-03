@@ -1,4 +1,4 @@
-a"""
+"""
 Agent Swarm OS: Free Multi-Model Failover Router
 Prioritizes: Hugging Face -> Gemini -> Groq -> OpenRouter:free
 """
