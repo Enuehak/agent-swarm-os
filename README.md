@@ -11,6 +11,8 @@
 > 감사·비밀값 스캔)를 통과합니다. 모델 호출과 실제 작업 실행, 배포는 다음 단계입니다.
 > 단계별 계획은 [docs/architecture.md](docs/architecture.md)를 보세요.
 
+![랜딩 화면](docs/landing.jpg)
+
 ## 구성
 
 ```mermaid
@@ -87,6 +89,13 @@ cd frontend && npm run lint && npm run typecheck && npm run build
 cd agent-api && ruff check . && ruff format --check . && pytest
 cd sandbox-runner && ruff check . && ruff format --check . && pytest
 ```
+
+## 화면
+
+상태 페이지는 브라우저에서 각 서비스의 `/healthz`를 직접 호출합니다. 아래는 API를 띄우지 않은
+상태라 "연결 없음"으로 표시된 화면입니다.
+
+![상태 페이지](docs/health.jpg)
 
 ## CI
 
